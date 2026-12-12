@@ -12,6 +12,7 @@ This helps manifold-style factories ramp up faster by preventing machines near t
 - Limits manufacturer output buffers by recipe cycles
 - Supports solid and fluid recipe inputs
 - Supports solid and fluid generator fuels
+- Supports applying to either solids, fluids or both
 - Supports supplemental generator water
 - Separate configurable input, output, and generator cycle counts
 - Generator buffer limiting can be enabled or disabled independently
@@ -80,9 +81,13 @@ Default values:
 ```text
 Input Buffer Cycles:       3
 Output Buffer Cycles:     10
+Apply to Solids: On
+Apply to liquids: On
 
 Enable Generator Buffers: On
 Generator Buffer Cycles:   3
+Apply to Generator Solids: On
+Apply to Generator Liquids: On
 ```
 
 These are intended as sensible starting values and can be changed to suit your factory.
